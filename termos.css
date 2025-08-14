@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1E1E1E;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: linear-gradient(to right, #9b4dca, #4c75d9);
+}
+
+.logo .icon {
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    display: inline-block;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #f0f0f0;
+}
+
+.search-icon input {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+}
+
+.search-icon input:focus {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer .social-media a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+.imagem {
+    padding: 10px;
+    width: 250px;
+}
+.termos {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10%;
+    background-color: #1a1a1a;
+}
+
+.termos .texto {
+    max-width: 60%;
+    color: white;
+}
+
+.termos h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.termos p {
+    line-height: 1.6;
+}
+
+.zap {
+    width: 50px;
+}
+.yt {
+    width: 50px;
+}
+.insta {
+    width: 50px;
+}
